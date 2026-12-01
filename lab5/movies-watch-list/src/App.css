@@ -1,0 +1,76 @@
+.app {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #6c45a0;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 35px;
+}
+
+.movie-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.movie-form input {
+  flex: 1;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+button {
+  border: none;
+  background: #8055b8;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+}
+
+button:hover {
+  background: #684198;
+}
+
+.movie-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 12px #0000000d;
+}
+
+.movie-card h3 {
+  margin-bottom: 10px;
+}
+
+.movie-card textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  resize: vertical;
+}
+
+.rating {
+  color: #f0ad32;
+  margin: 10px 0;
+}
+
+.remove-btn {
+  background: #dc5555;
+}
+
+.remove-btn:hover {
+  background: #bd3838;
+}
